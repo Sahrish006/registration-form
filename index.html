@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Form Challenge</title>
+  </head>
+  <body>
+    <h1>User Registeration</h1>
+    First Name: <input type="First Name" />
+    <br /><br>
+    Last Name: <input type="Last Name" />
+    <br /><br>
+    Password: <input type="password" />
+    <br /><br>
+    Bio: <textarea name="Bio" cols="40" rows="2"></textarea>
+    <br /><br>
+    <fieldset>
+      <legend>Gender</legend>
+      <input id="Male" type="radio" name="gender" value="m" />Male
+      <br /><br>
+      <input id="Female" type="radio" name="gender" value="f" />Female
+    </fieldset>
+    <br /><br>
+    <fieldset>
+      <legend>Interests</legend>
+      <input type="checkbox" />Music
+      <br />
+      <input type="checkbox" />Sports
+      <br />
+      <input type="checkbox" />Reading
+      <br /><br>
+    </fieldset>
+    Country:
+    <select name="countries">
+      <option value="United States">United States</option>
+      <option value="Australia">Australia</option>
+      <option value="Pakistan">Pakistan</option>
+      <option value="Newzealand">Newzealand</option>
+      <option value="West Indies">West Indies</option>
+      <option value="South Africa">South Africa</option>
+      <option value="England">England</option>
+      <option value="Sri Lanka">Sri Lanka</option>
+      <option value="Bangladesh">Bangladesh</option>
+      <option value="Oman">Oman</option>
+    </select>
+    <br /><br>
+    Preferred Colors:
+    <select name="colors" size="3" multiple="multiple">
+      <option  type="colors" value="Red" selected="selected">Red</option>
+      <option value="Blue" selected="selected">Blue</option>
+      <option value="Green" selected="selected">Green</option>
+      <option value="Yellow" selected="selected">Yellow</option>
+      <option value="Pink" selected="selected">Pink</option>
+    </select>
+    <br /><br>
+    Profile Picture:
+    <input type="file" name="choosen file"/> 
+    
+    <br /><br>
+    Birthdate: <input type="date" />
+    <br /><br>
+    Email: <input type="email" name="email" />
+    <br /><br>
+    Website: <input type="website" name="website" />
+    <br /><br>
+    Search: <input type="search" />
+    <br /><br>
+    <input type="submit" value="Submit" />
+  </body>
+</html>
